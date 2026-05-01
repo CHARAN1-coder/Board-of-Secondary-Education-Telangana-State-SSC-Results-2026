@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TS SSC Results 2026 | Official Marks Bridge</title>
+    
+    <!-- PWA Meta Tags -->
+    <meta name="theme-color" content="#003366">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <link rel="icon" type="image/png" href="https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Seal_of_Telangana.svg/1200px-Seal_of_Telangana.svg.png">
+    
+    <!-- Web Manifest -->
+    <link rel="manifest" href="data:application/manifest+json;base64,ewogICJnameIjogIlRTIFNTQyBSZXN1bHQgUG9ydGFsIiwKICAic2hvcnRfbmFtZSI6ICJUUyBTU0MiLAogICJzdGFydF91cmwiOiAiLiIsCiAgImRpc3BsYXkiOiAic3RhbmRhbG9uZSIsCiAgImJhY2tncm91bmRfY29sb3IiOiAiI2YxZjUmOSIsCiAgInRoZW1lX2NvbG9yIjogIiMwMDMzNjYiLAogICJpY29ucyI6IFsKICAgIHsKICAgICAgInNyYyI6ICJodHRwczovL3VwbG9hZC53aWtpbWVkaWEub3JnL3dpa2lwZWRpYS9jb21tb25zL3RodW1iLzEvMTEvU2VhbF9vZl9UZWxhbmdhbmEuc3ZnLzEyMDBweC1TZWFsX29mX1RlbGFuZ2FuYS5zdmcucG5nIiwKICAgICAgInNpemVzIjogIjUxMng1MTIiLAogICAgICAidHlwZSI6ICJpbWFnZS9wbmciCiAgICB9CiAgXQp9">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap');
+        body { font-family: 'Plus Jakarta Sans', sans-serif; background-color: #f1f5f9; }
+        .gov-header { background: linear-gradient(to right, #003366, #004080); }
+        .glass-card { background: rgba(255, 255, 255, 0.95); backdrop-filter: blur(10px); }
+        .step-number { @apply w-6 h-6 bg-blue-600 text-white rounded-full flex items-center justify-center text-[10px] font-bold; }
+        
+        @media print {
+            .no-print { display: none !important; }
+            body { background-color: white !important; }
+            main { padding: 0 !important; max-width: 100% !important; }
+            #memoContainer { display: block !important; margin-top: 0 !important; }
+            .memo-main-card { box-shadow: none !important; border: 1px solid #eee !important; padding: 20px !important; border-radius: 0 !important; }
+            .print-header { display: flex !important; border-bottom: 2px solid #003366; padding-bottom: 20px; margin-bottom: 30px; }
+        }
+    </style>
+</head>
+<body class="min-h-screen">
+
+    <header class="gov-header text-white no-print">
+        <div class="max-w-6xl mx-auto px-6 py-6 flex flex-col md:flex-row justify-between items-center gap-6">
+            <div class="flex items-center gap-4">
+                <div class="bg-white p-1 rounded-full shadow-lg">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Seal_of_Telangana.svg/1200px-Seal_of_Telangana.svg.png" alt="TS Logo" class="h-16 w-16 object-contain">
+                </div>
+                <div>
+                    <h1 class="text-2xl font-extrabold tracking-tight uppercase">Board of Secondary Education</h1>
+                    <p class="text-sm font-medium text-blue-200 tracking-widest uppercase">Telangana State | SSC Results 2026</p>
+                </div>
+            </div>
+            <div class="flex items-center gap-4">
+                <button id="installBtn" class="hidden bg-white/10 hover:bg-white/20 px-4 py-2 rounded-xl text-xs font-bold transition-all border border-white/20">
+                    📥 Install App
+                </button>
+                <span class="bg-orange-500 text-white px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-widest">v3.0 Smart Scan</span>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-5xl mx-auto px-6 py-10">
+        
+        <!-- Instruction Guide Section -->
+        <div class="no-print mb-10">
+            <h2 class="text-slate-800 font-extrabold text-xl mb-6 flex items-center gap-3">
+                <svg class="w-6 h-6 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                Quick Guide
+            </h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200 flex gap-4">
+                    <div class="step-number shrink-0">1</div>
+                    <p class="text-sm text-slate-700 font-semibold">
+                        Click <button onclick="window.open('https://results.bse.telangana.gov.in', '_blank')" class="text-blue-600 underline font-bold">here</button> to open the Official Board Portal and check your result.
+                    </p>
+                </div>
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200 flex gap-4">
+                    <div class="step-number shrink-0">2</div>
+                    <p class="text-sm text-slate-700 font-semibold">
+                        Select all text on the result page (Ctrl+A), Copy (Ctrl+C), and <span class="text-green-600">Paste</span> it in the big box below.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div id="searchUI" class="no-print mb-12">
+            <div class="glass-card p-10 rounded-[40px] shadow-2xl border border-blue-100">
+                <h2 class="text-2xl font-black text-slate-800 mb-6 text-center">Paste Official Result Here</h2>
+                <textarea id="dataPaste" oninput="parseOfficialData()" placeholder="Click here and Paste (Ctrl+V) everything you copied from the official site..." 
+                          class="w-full h-40 p-6 rounded-3xl border-4 border-dashed border-slate-200 focus:border-blue-500 outline-none text-base transition-all"></textarea>
+                <div class="flex items-center justify-center gap-4 mt-6">
+                    <span class="flex items-center gap-2 text-xs font-bold text-slate-400">
+                        <span class="w-2 h-2 bg-green-500 rounded-full animate-pulse"></span>
+                        Automatic Name Detection
+                    </span>
+                    <span class="flex items-center gap-2 text-xs font-bold text-slate-400">
+                        <span class="w-2 h-2 bg-blue-500 rounded-full animate-pulse"></span>
+                        Total Marks Accuracy Fix
+                    </span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Memo Output Section -->
+        <div id="memoContainer" class="hidden animate-in fade-in slide-in-from-bottom-4 duration-700">
+            <!-- Official Looking Header for Print -->
+            <div class="hidden print-header items-center gap-6 mb-8">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Seal_of_Telangana.svg/1200px-Seal_of_Telangana.svg.png" class="h-20 w-20">
+                <div>
+                    <h1 class="text-2xl font-bold text-slate-900">BOARD OF SECONDARY EDUCATION, TELANGANA</h1>
+                    <p class="text-slate-600 font-bold uppercase">SSC Public Examinations 2026 - Provisional Memo</p>
+                </div>
+            </div>
+
+            <div class="memo-main-card bg-white p-10 md:p-14 rounded-[50px] shadow-2xl border border-slate-100 relative overflow-hidden">
+                <div class="flex flex-col md:flex-row justify-between items-start border-b pb-10 mb-10 gap-6">
+                    <div>
+                        <h3 class="text-slate-400 text-[10px] font-bold uppercase tracking-[0.2em] mb-3">Candidate Information</h3>
+                        <div class="space-y-1">
+                            <p id="resName" class="text-3xl font-black text-slate-900 tracking-tight">CANDIDATE NAME</p>
+                            <div class="flex items-center gap-3">
+                                <span class="text-xs font-bold text-slate-400 uppercase tracking-widest">HT No:</span>
+                                <span id="resHT" class="text-lg font-bold text-blue-600 tracking-widest">----------</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div id="statusBadge" class="px-8 py-3 rounded-2xl text-xs font-black uppercase tracking-widest shadow-sm">PASSED</div>
+                </div>
+
+                <table class="w-full mb-12">
+                    <thead>
+                        <tr class="text-left text-[10px] font-bold text-slate-400 uppercase tracking-[0.2em] border-b">
+                            <th class="pb-5">Subject Name</th>
+                            <th class="pb-5 text-center">Marks</th>
+                            <th class="pb-5 text-center">Grade</th>
+                            <th class="pb-5 text-right">Points</th>
+                        </tr>
+                    </thead>
+                    <tbody id="memoRows" class="text-slate-800 font-semibold"></tbody>
+                </table>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <div class="p-8 rounded-[32px] bg-slate-50 text-center border border-slate-100">
+                        <p class="text-[10px] font-bold text-slate-400 uppercase tracking-widest mb-2">Result GPA</p>
+                        <p id="resGPA" class="text-4xl font-black text-slate-900">0.0</p>
+                    </div>
+                    <div class="p-8 rounded-[32px] bg-slate-50 text-center border border-slate-100">
+                        <p class="text-[10px] font-bold text-slate-400 uppercase tracking-widest mb-2">Percentage</p>
+                        <p id="resPerc" class="text-4xl font-black text-slate-900">0%</p>
+                    </div>
+                    <div class="p-8 rounded-[32px] bg-blue-600 text-white text-center shadow-2xl shadow-blue-200">
+                        <p class="text-[10px] font-bold text-blue-100 uppercase tracking-widest mb-2">Total Marks</p>
+                        <p id="resMarks" class="text-4xl font-black">0 / 600</p>
+                    </div>
+                </div>
+
+                <div class="mt-14 text-center border-t pt-8">
+                    <p class="text-[9px] text-slate-300 italic mb-6">Generated on: <span id="genDate"></span></p>
+                    <button onclick="window.print()" class="no-print bg-slate-900 hover:bg-black text-white px-14 py-5 rounded-[24px] font-bold flex items-center gap-3 mx-auto transition-all shadow-xl active:scale-95">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        DOWNLOAD PDF MEMO
+                    </button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        // Set date
+        document.getElementById('genDate').innerText = new Date().toLocaleString();
+
+        // PWA Setup
+        let deferredPrompt;
+        window.addEventListener('beforeinstallprompt', (e) => {
+            e.preventDefault();
+            deferredPrompt = e;
+            document.getElementById('installBtn').classList.remove('hidden');
+        });
+
+        document.getElementById('installBtn').addEventListener('click', async () => {
+            if (deferredPrompt) {
+                deferredPrompt.prompt();
+                const { outcome } = await deferredPrompt.userChoice;
+                if (outcome === 'accepted') document.getElementById('installBtn').classList.add('hidden');
+                deferredPrompt = null;
+            }
+        });
+
+        // Smart Parsing Logic
+        const gradeMap = { 'A1': 10, 'A2': 9, 'B1': 8, 'B2': 7, 'C1': 6, 'C2': 5, 'D': 4, 'E': 0 };
+
+        function parseOfficialData() {
+            const rawText = document.getElementById('dataPaste').value;
+            if (!rawText) return;
+
+            // 1. Detect Candidate Name
+            const nameMatch = rawText.match(/CANDIDATE'S NAME:\s*(.*)/i);
+            const name = nameMatch ? nameMatch[1].trim() : "CANDIDATE NAME";
+
+            // 2. Detect Hall Ticket Number
+            const htMatch = rawText.match(/ROLL NUMBER:\s*(\d+)/i) || rawText.match(/Hall Ticket No:\s*(\d+)/i);
+            const ht = htMatch ? htMatch[1].trim() : "----------";
+
+            const subjects = [
+                { name: '1st Language', keys: ['First Language', '1ST LANG'] },
+                { name: '2nd Language', keys: ['Second Language', '2ND LANG'] },
+                { name: '3rd Language', keys: ['Third Language', '3RD LANG'] },
+                { name: 'Mathematics', keys: ['Mathematics', 'MATH'] },
+                { name: 'Science', keys: ['Science', 'SCIENCE'] },
+                { name: 'Social Studies', keys: ['Social Studies', 'SOCIAL'] }
+            ];
+
+            let results = [];
+            let sumRealMarks = 0;
+            let sumGradePts = 0;
+            let hasRealMarks = false;
+
+            subjects.forEach(sub => {
+                const searchKeys = sub.keys.join('|');
+                const marksRegex = new RegExp(`(${searchKeys}).*?100\\s+(\\d{2,3})`, 'i');
+                const gradeRegex = new RegExp(`(${searchKeys}).*?\\s+([A-E][1-2]|[D-E])`, 'i');
+                
+                const marksMatch = rawText.match(marksRegex);
+                const gradeMatch = rawText.match(gradeRegex);
+
+                let actualMarks = null;
+                let grade = "-";
+                let pts = 0;
+
+                if (marksMatch && marksMatch[2]) {
+                    actualMarks = parseInt(marksMatch[2]);
+                    hasRealMarks = true;
+                }
+                if (gradeMatch && gradeMatch[2]) {
+                    grade = gradeMatch[2].toUpperCase();
+                    pts = gradeMap[grade] || 0;
+                }
+                if (grade !== "-" || actualMarks !== null) {
+                    results.push({ name: sub.name, marks: actualMarks, grade: grade, pts: pts });
+                    if (actualMarks) sumRealMarks += actualMarks;
+                    sumGradePts += pts;
+                }
+            });
+
+            if (results.length > 0) {
+                document.getElementById('memoContainer').classList.remove('hidden');
+                document.getElementById('resName').innerText = name;
+                document.getElementById('resHT').innerText = ht;
+                
+                document.getElementById('memoRows').innerHTML = results.map(r => `
+                    <tr class="border-b border-slate-50">
+                        <td class="py-5 uppercase text-[10px] font-extrabold text-slate-500 tracking-tight">${r.name}</td>
+                        <td class="text-center py-5 font-black text-blue-600 text-lg">${r.marks || '--'}</td>
+                        <td class="text-center py-5"><span class="bg-slate-100 px-3 py-1 rounded-lg text-slate-800 font-black text-sm">${r.grade}</span></td>
+                        <td class="text-right py-5 font-black text-slate-300">${r.pts}</td>
+                    </tr>
+                `).join('');
+
+                const gpa = sumGradePts / results.length;
+                const perc = gpa * 9.5;
+                const finalMarks = hasRealMarks ? sumRealMarks : Math.round((perc / 100) * 600);
+
+                document.getElementById('resGPA').innerText = gpa.toFixed(1);
+                document.getElementById('resPerc').innerText = Math.round(perc) + "%";
+                document.getElementById('resMarks').innerText = `${finalMarks} / 600`;
+
+                const failed = results.some(r => r.grade === 'E' || (r.marks && r.marks < 35));
+                const badge = document.getElementById('statusBadge');
+                badge.innerText = failed ? "FAILED" : "PASSED";
+                badge.className = failed ? "px-8 py-3 rounded-2xl text-xs font-black bg-red-100 text-red-600" : "px-8 py-3 rounded-2xl text-xs font-black bg-green-100 text-green-600";
+            }
+        }
+    </script>
+</body>
+</html>
